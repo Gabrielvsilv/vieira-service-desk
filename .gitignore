@@ -1,0 +1,13 @@
+target/
+*.class
+.vscode/
+.idea/
+*.iml
+*.log
+.env
+.env.*
+Thumbs.db
+.DS_Store
+.github/modernize/
+# Arquivos temporários
+tmp/
